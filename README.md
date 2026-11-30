@@ -1,52 +1,38 @@
-<h1 align="center">💻 Olá, eu sou o Enzzo</h1>
-<h3 align="center">Desenvolvedor Full-Stack em formação</h3>
+<h1 align="center">Enzzo Noronha</h1>
+<p align="center"><strong>Desenvolvedor Full-Stack em formação · Fundador da Noronha Studio</strong></p>
+<p align="center">Design. Tecnologia. Automação.</p>
 
-<br>
+---
 
-<h3 align="left">
-🎓 Estudante de informática em escola profissionalizante <br>
-🎯 Foco em me tornar Engenheiro de Software <br>
-🧠 Experiência de aproximadamente 2 anos com programação <br>
-⚙️ Desenvolvimento front-end e back-end <br>
-🚀 Interesse em projetos reais e soluções SaaS <br>
-📚 Sempre evoluindo e aprendendo novas tecnologias
-</h3>
+## Sobre mim
 
-<br>
+Sou estudante de informática e desenvolvedor com foco em soluções digitais. Meu objetivo é me tornar engenheiro de software, unindo aprendizado contínuo e projetos práticos.
 
-<h3 align="left">
-❓ Desenvolvimento web, lógica de programação e projetos
-</h3>
+Na **Noronha Studio**, trabalho com desenvolvimento web, sistemas personalizados e automações para resolver problemas reais.
 
-<h3 align="left">
-⚡ Prefiro aprender criando projetos na prática
-</h3>
+## Tecnologias
 
-<br>
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,py,bootstrap,nodejs,postgres,git,github" alt="HTML, CSS, JavaScript, Python, Bootstrap, Node.js, PostgreSQL, Git e GitHub" />
+</p>
 
-<h3 align="center">🚀 Tecnologias</h3>
+## Projetos selecionados
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="60"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="60"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="60"/>
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="60"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="60"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="60"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="60"/>
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="60"/>
-</div>
+| Projeto | Área |
+| --- | --- |
+| [IA Pessoal](https://github.com/Enzzo-Noronha/IA-Pessoal) | Inteligência artificial |
+| [Cardápio digital](https://github.com/Enzzo-Noronha/Cardapio) | Desenvolvimento web |
+| [Cardápios virtuais](https://github.com/Enzzo-Noronha/Cardapio-Virtuais) | Soluções digitais |
+| [To-do list](https://github.com/Enzzo-Noronha/To-Do-List-com-persist-ncia) | Produtividade e persistência |
 
-<br>
+## Noronha Studio
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Enzzo-Noronha&show_icons=true&theme=dracula" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Enzzo-Noronha&layout=compact&theme=dracula" height="150"/>
-</div>
+Desenvolvimento de sites, landing pages, sistemas sob medida e automações.
+
+**Seu problema. Nossa solução.**
+
+[Instagram da Noronha Studio](https://www.instagram.com/noronha.studioo/)
+
+---
+
+<p align="center">Construindo soluções. Aprendendo continuamente.</p>
