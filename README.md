@@ -44,26 +44,18 @@ const enzzonoronha = {
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>01 / IA Pessoal</h3>
-<p>Projeto pessoal voltado à inteligência artificial e à experimentação de soluções com IA.</p>
+<a href="https://github.com/Enzzo-Noronha/IA-Pessoal"><img src="https://raw.githubusercontent.com/Enzzo-Noronha/IA-Pessoal/main/assets/portfolio-banner.svg" alt="Local AI"/></a>
+<h3>01 / Local AI</h3>
+<p>Assistente de IA para Windows com Ollama, consulta a documentos e ferramentas de programação.</p>
+<p><strong>Python · Ollama · RAG</strong></p>
 <a href="https://github.com/Enzzo-Noronha/IA-Pessoal">Explorar repositório →</a>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Enzzo-Noronha/Cardapio-Virtuais"><img src="https://raw.githubusercontent.com/Enzzo-Noronha/Cardapio-Virtuais/main/assets/portfolio-banner.svg" alt="Cardápio digital"/></a>
 <h3>02 / Cardápio Digital</h3>
-<p>Solução web para apresentar cardápios em formato digital.</p>
-<a href="https://github.com/Enzzo-Noronha/Cardapio">Explorar repositório →</a>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<h3>03 / Cardápios Virtuais</h3>
-<p>Projeto voltado a soluções digitais para o segmento de alimentação.</p>
+<p>Cardápio responsivo com carrinho, variações de produtos e pedidos via WhatsApp.</p>
+<p><strong>HTML · CSS · JavaScript</strong></p>
 <a href="https://github.com/Enzzo-Noronha/Cardapio-Virtuais">Explorar repositório →</a>
-</td>
-<td valign="top">
-<h3>04 / To-do List</h3>
-<p>Aplicação de gerenciamento de tarefas com persistência de dados.</p>
-<a href="https://github.com/Enzzo-Noronha/To-Do-List-com-persist-ncia">Explorar repositório →</a>
 </td>
 </tr>
 </table>
